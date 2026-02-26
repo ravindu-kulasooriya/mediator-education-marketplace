@@ -1,0 +1,19 @@
+<!-- res/layout/item_button.xml -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="100dp"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:padding="15dp">
+
+    <Button
+        android:id="@+id/subject_btn"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:background="@drawable/white_btn"
+        android:padding="12dp"
+        android:textColor="@color/black"
+        android:fontFamily="@font/bold"
+        android:textSize="20sp"
+        app:backgroundTint="@null" />
+</LinearLayout>
